@@ -1,0 +1,11 @@
+package com.example.auto;
+
+public class Frontend implements ICourse {
+
+	@Override
+	public void showTopics() {
+		// TODO Auto-generated method stub
+
+	}
+
+}

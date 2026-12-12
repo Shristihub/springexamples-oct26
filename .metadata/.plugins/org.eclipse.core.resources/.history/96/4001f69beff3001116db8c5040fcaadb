@@ -1,0 +1,11 @@
+package com.example.javabased;
+
+public class CardPayment implements IPayment {
+
+	@Override
+	public void doPayment(double amount) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

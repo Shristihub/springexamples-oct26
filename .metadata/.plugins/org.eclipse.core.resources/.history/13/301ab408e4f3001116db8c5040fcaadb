@@ -1,0 +1,20 @@
+package com.example.auto;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.stereotype.Component;
+
+@Component
+public class Institute {
+
+	// has ICourse as property
+	// autowiring by type
+	@Autowired
+	@Qualifier("frontend") // used to choose one single bean
+	ICourse course;  // equivalent to course= new Frontend
+	
+	public void getAllDetails() {
+		//call the method of the interface
+		course.showTopics();
+	}
+}

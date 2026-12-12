@@ -1,0 +1,12 @@
+package com.example.auto;
+
+public class Institute {
+
+	// has ICourse as property
+	ICourse course;
+	
+	void getAllDetails() {
+		//call the method pf the interface
+		course.ge
+	}
+}

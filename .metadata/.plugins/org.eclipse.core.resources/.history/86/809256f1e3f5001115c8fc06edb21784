@@ -1,0 +1,36 @@
+package com.restaurantapp.service;
+
+import java.util.List;
+
+import com.restaurantapp.model.Restaurant;
+import com.restaurantapp.model.enums.RestaurantType;
+
+public interface IRestaurantService {
+	
+	List<Restaurant> getAllRestaurants();
+	List<Restaurant> getByCity(String city);
+	
+	// get by cost for two lesser than 1000
+	List<Restaurant> getByLesserCost(double cost);
+	// get all veg restaurant details
+	List<Restaurant> getByType(String type);
+	
+	// get by veg type and bangalore city
+	List<Restaurant> getByTypeAndCity(RestaurantType type,String city);
+	
+	// get by italian cuisine
+	List<Restaurant> getByCuisine(String cuisine);
+	
+	// veg restaurant with SI cuisine
+	List<Restaurant> getByTypeAndCuisine(RestaurantType type, String cuisine);
+	
+	// get the restaurants having the name containing Udupi
+	List<Restaurant> getByNameContains(String name);
+   
+   // get all veg restaurant names by type and cuisine
+   List<String>	getByTypeCuisine(RestaurantType type, String cuisine);
+
+   // get one restaurant
+   Restaurant getById(int restaurantId);
+	
+}

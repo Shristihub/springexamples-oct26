@@ -1,0 +1,10 @@
+package com.example.auto;
+
+public class Frontend implements ICourse {
+
+	@Override
+	public void showTopics() {
+		System.out.println("Html, css, React");
+	}
+
+}

@@ -1,0 +1,5 @@
+package com.restaurantapp.model.enums;
+
+public enum Cuisine {
+
+}

@@ -1,0 +1,17 @@
+package com.restaurantapp.model;
+
+import com.restaurantapp.model.enums.RestaurantType;
+
+public class Restauarant {
+
+	private String restaurantName;
+	private Integer restaurantId;
+	private String city;
+	private String cuisine; // SI,NI,ITALIAN,CONTINENTAL,CHINESE
+	//datatype as enum
+	private RestaurantType type; //VEG, NONVEG
+	private int ratings;
+	private double costForTwo;
+	
+	
+}

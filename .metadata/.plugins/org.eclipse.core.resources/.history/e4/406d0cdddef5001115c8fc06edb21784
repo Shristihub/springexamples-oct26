@@ -1,0 +1,22 @@
+package com.restaurantapp.model;
+
+import java.util.List;
+
+import com.restaurantapp.model.enums.RestaurantType;
+
+public interface IRestaurantService {
+	
+	List<Restaurant> getAllRestaurants();
+	List<Restaurant> getByCity(String city);
+	List<Restaurant> getByLesserCost(double cost);
+	List<Restaurant> getByType(String type);
+	
+	List<Restaurant> getByTypeAndCity(RestaurantType type,String city);
+	// get italian cuisine
+	List<Restaurant> getByCuisine(String cuisine);
+	// veg restaurant with SI cuisine
+	List<Restaurant> getByTypeAndCuisine(RestaurantType type, String cuisine);
+
+	getById(int rs)
+	
+}

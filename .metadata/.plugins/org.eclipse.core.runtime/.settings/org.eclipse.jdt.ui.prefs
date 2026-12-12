@@ -1,0 +1,10 @@
+content_assist_lru_history=<?xml version\="1.0" encoding\="UTF-8" standalone\="no"?><history maxLHS\="100" maxRHS\="10"><lhs name\="com.example.auto.ICourse"><rhs name\="com.example.auto.Frontend"/><rhs name\="com.example.auto.Backend"/><rhs name\="com.example.auto.Cloud"/></lhs><lhs name\="com.example.javabased.IPayment"><rhs name\="com.example.javabased.CardPayment"/></lhs><lhs name\="com.example.javabased.CardPayment"><rhs name\="com.example.javabased.CardPayment"/></lhs><lhs name\="com.restaurantapp.util.RestaurantUtil"><rhs name\="com.restaurantapp.util.RestaurantUtil"/></lhs><lhs name\="java.lang.Enum"><rhs name\="com.restaurantapp.model.enums.RestaurantType"/></lhs><lhs name\="java.lang.constant.Constable"><rhs name\="com.restaurantapp.model.enums.RestaurantType"/></lhs><lhs name\="com.restaurantapp.model.enums.RestaurantType"><rhs name\="com.restaurantapp.model.enums.RestaurantType"/></lhs></history>
+content_assist_number_of_computers=14
+content_assist_proposals_background=255,255,255
+content_assist_proposals_foreground=0,0,0
+eclipse.preferences.version=1
+org.eclipse.jdt.ui.formatterprofiles.version=23
+spelling_locale_initialized=true
+typefilter_migrated_2=true
+useAnnotationsPrefPage=true
+useQuickDiffPrefPage=true

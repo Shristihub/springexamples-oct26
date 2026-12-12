@@ -1,0 +1,32 @@
+package com.example;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.CommandLineRunner;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import com.example.auto.Cloud;
+import com.example.auto.Institute;
+
+@SpringBootApplication
+public class SpringBootAutowiringApplication implements CommandLineRunner{
+
+    private final Cloud cloud;
+
+    SpringBootAutowiringApplication(Cloud cloud) {
+        this.cloud = cloud;
+    }
+
+	public static void main(String[] args) {
+		SpringApplication.run(SpringBootAutowiringApplication.class, args);
+	}
+
+	@Autowired
+	private Institute institute;
+	
+	@Override
+	public void run(String... args) throws Exception {
+		System.out.println("Get Course Details");
+		institute.
+	}
+
+}

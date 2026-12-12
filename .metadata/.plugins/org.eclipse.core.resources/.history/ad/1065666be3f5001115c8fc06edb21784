@@ -1,0 +1,78 @@
+package com.restaurantapp.service;
+
+import java.util.List;
+
+import com.restaurantapp.model.Restaurant;
+import com.restaurantapp.model.enums.RestaurantType;
+import com.restaurantapp.util.RestaurantUtil;
+
+public class RestaurantServiceImpl implements IRestaurantService {
+	
+	private RestaurantUtil restaurantUtil;
+	
+	public RestaurantServiceImpl(RestaurantUtil restaurantUtil) {
+		super();
+		this.restaurantUtil = restaurantUtil;
+	}
+
+	@Override
+	public List<Restaurant> getAllRestaurants() {
+		
+		return restaurantUtil.showRestaurants();
+	}
+
+	@Override
+	public List<Restaurant> getByCity(String city) {
+		
+		return null;
+	}
+
+	@Override
+	public List<Restaurant> getByLesserCost(double cost) {
+		
+		return null;
+	}
+
+	@Override
+	public List<Restaurant> getByType(String type) {
+		
+		return null;
+	}
+
+	@Override
+	public List<Restaurant> getByTypeAndCity(RestaurantType type, String city) {
+		
+		return null;
+	}
+
+	@Override
+	public List<Restaurant> getByCuisine(String cuisine) {
+		
+		return null;
+	}
+
+	@Override
+	public List<Restaurant> getByTypeAndCuisine(RestaurantType type, String cuisine) {
+		
+		return null;
+	}
+
+	@Override
+	public Restaurant getById(int restaurantId) {
+		
+		return null;
+	}
+
+	@Override
+	public List<Restaurant> getByNameContains(String name) {
+		
+		return null;
+	}
+
+	@Override
+	public List<String> getByTypeCuisine(RestaurantType type, String cuisine) {
+		
+		return null;
+	}
+
+}

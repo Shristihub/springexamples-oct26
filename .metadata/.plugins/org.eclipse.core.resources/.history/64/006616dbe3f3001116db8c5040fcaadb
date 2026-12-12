@@ -1,0 +1,17 @@
+package com.example.auto;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+
+@Component
+public class Institute {
+
+	// has ICourse as property
+	@Autowired
+	ICourse course;
+	
+	public void getAllDetails() {
+		//call the method of the interface
+		course.showTopics();
+	}
+}

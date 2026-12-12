@@ -1,0 +1,26 @@
+package com.spring.constr;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class Student {
+
+	private String studName;
+
+	public String getStudName() {
+		return studName;
+	}
+
+	public void setStudName(String studName) {
+		this.studName = studName;
+	}
+
+	@Override
+	public String toString() {
+		return "Student [studName=" + studName + "]";
+	}
+	
+	
+	
+	
+}

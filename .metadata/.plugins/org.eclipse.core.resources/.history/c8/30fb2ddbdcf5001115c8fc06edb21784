@@ -1,0 +1,5 @@
+package com.restaurantapp.exceptions;
+
+public class RestaurantNotFoundException {
+
+}

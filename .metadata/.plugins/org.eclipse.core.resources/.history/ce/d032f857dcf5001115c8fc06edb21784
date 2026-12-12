@@ -1,0 +1,14 @@
+package com.restaurantapp.model;
+
+public class Restauarant {
+
+	private String restaurantName;
+	private Integer restaurantId;
+	private String city;
+	private String cuisine; // SI,NI,ITALIAN,CONTINENTAL,CHINESE
+	private String type; //VEG, NONVEG
+	private int ratings;
+	private double costForTwo;
+	
+	
+}

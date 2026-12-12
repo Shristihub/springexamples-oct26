@@ -1,0 +1,1362 @@
+!SESSION 2026-12-12 08:11:54.694 -----------------------------------------------
+eclipse.buildId=4.38.0.202512052019
+java.version=25.0.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.springframework.boot.ide.branding.springtools
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.springtools -data D:\2026\backendapps\springexamples-oct26
+
+This is a continuation of log file D:\2026\backendapps\springexamples-oct26\.metadata\.bak_1.log
+Created Time: 2026-12-12 10:07:58.282
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:07:58.282
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:07:58.283
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:07:58.283
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:07:58.283
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:07:58.295
+!MESSAGE 10:07:58.163 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - Finished scanning affected files [D:\2026\backendapps\springexamples-oct26\spring-restaurantapp-streams\src\main\java\com\restaurantapp\SpringRestaurantappStreamsApplication.java]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:07:58.813
+!MESSAGE 10:07:58.813 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:07:58.853
+!MESSAGE 10:07:58.853 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:07:58.863
+!MESSAGE 10:07:58.857 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:07:58.863
+!MESSAGE 10:07:58.859 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:12.999
+!MESSAGE 10:08:12.999 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:13.120
+!MESSAGE 10:08:13.120 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:13.129
+!MESSAGE 10:08:13.129 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:13.135
+!MESSAGE 10:08:13.135 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:13.783
+!MESSAGE 10:08:13.623 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:13.901
+!MESSAGE 10:08:13.901 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:14.123
+!MESSAGE 10:08:14.122 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:14.146
+!MESSAGE 10:08:14.143 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:14.147
+!MESSAGE 10:08:14.147 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:15.599
+!MESSAGE Error injecting: org.apache.maven.plugins.jar.JarMojo
+!STACK 0
+com.google.inject.ProvisionException: Unable to provision, see the following errors:
+
+1) [Guice/ErrorInCustomProvider]: OutOfScopeException: Cannot access session scope outside of a scoping block
+  at SessionScopeModule.configure(SessionScopeModule.java:55)
+      \_ installed by: WireModule -> SessionScopeModule
+  at JarMojo.<init>(JarMojo.java:72)
+      \_ for 2nd parameter
+  while locating JarMojo
+
+Learn more:
+  https://github.com/google/guice/wiki/ERROR_IN_CUSTOM_PROVIDER
+
+1 error
+
+======================
+Full classname legend:
+======================
+JarMojo:             "org.apache.maven.plugins.jar.JarMojo"
+OutOfScopeException: "com.google.inject.OutOfScopeException"
+SessionScopeModule:  "org.apache.maven.session.scope.internal.SessionScopeModule"
+WireModule:          "org.eclipse.sisu.wire.WireModule"
+========================
+End of classname legend:
+========================
+
+	at com.google.inject.internal.InternalProvisionException.toProvisionException(InternalProvisionException.java:251)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1104)
+	at com.google.inject.internal.InjectorImpl.getInstance(InjectorImpl.java:1139)
+	at org.eclipse.sisu.space.AbstractDeferredClass.get(AbstractDeferredClass.java:50)
+	at com.google.inject.internal.ProviderInternalFactory.provision(ProviderInternalFactory.java:86)
+	at com.google.inject.internal.InternalFactoryToInitializableAdapter.provision(InternalFactoryToInitializableAdapter.java:57)
+	at com.google.inject.internal.ProviderInternalFactory$1.call(ProviderInternalFactory.java:67)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:109)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:124)
+	at com.google.inject.internal.ProvisionListenerStackCallback.provision(ProvisionListenerStackCallback.java:66)
+	at com.google.inject.internal.ProviderInternalFactory.circularGet(ProviderInternalFactory.java:62)
+	at com.google.inject.internal.InternalFactoryToInitializableAdapter.get(InternalFactoryToInitializableAdapter.java:47)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1101)
+	at org.eclipse.sisu.inject.Guice4$2.get(Guice4.java:235)
+	at org.eclipse.sisu.inject.LazyBeanEntry.getValue(LazyBeanEntry.java:83)
+	at org.eclipse.sisu.plexus.LazyPlexusBean.getValue(LazyPlexusBean.java:53)
+	at org.codehaus.plexus.DefaultPlexusContainer.lookup(DefaultPlexusContainer.java:267)
+	at org.codehaus.plexus.DefaultPlexusContainer.lookup(DefaultPlexusContainer.java:259)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getConfiguredMojo(DefaultMavenPluginManager.java:491)
+	at org.eclipse.m2e.core.internal.embedder.MavenImpl.getConfiguredMojo(MavenImpl.java:215)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.reflectManifestGeneration(AbstractMavenArchiverConfigurator.java:439)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.lambda$3(AbstractMavenArchiverConfigurator.java:398)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:342)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:281)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.generateManifest(AbstractMavenArchiverConfigurator.java:371)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.mavenProjectChanged(AbstractMavenArchiverConfigurator.java:228)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator$1.build(AbstractMavenArchiverConfigurator.java:178)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilderImpl.lambda$2(MavenBuilderImpl.java:159)
+	at java.base/java.util.LinkedHashMap.forEach(LinkedHashMap.java:987)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilderImpl.build(MavenBuilderImpl.java:139)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$1.method(MavenBuilder.java:164)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$1.method(MavenBuilder.java:1)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:109)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:295)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:342)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:281)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1109)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:299)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:355)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:449)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:452)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:564)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:512)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:594)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:208)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:309)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: com.google.inject.OutOfScopeException: Cannot access session scope outside of a scoping block
+	at org.apache.maven.session.scope.internal.SessionScope.getScopeState(SessionScope.java:70)
+	at org.apache.maven.session.scope.internal.SessionScope.lambda$scope$2(SessionScope.java:92)
+	at com.google.inject.internal.InternalFactoryToProviderAdapter.get(InternalFactoryToProviderAdapter.java:45)
+	at com.google.inject.internal.SingleParameterInjector.inject(SingleParameterInjector.java:40)
+	at com.google.inject.internal.SingleParameterInjector.getAll(SingleParameterInjector.java:60)
+	at com.google.inject.internal.ConstructorInjector.provision(ConstructorInjector.java:113)
+	at com.google.inject.internal.ConstructorInjector.access$000(ConstructorInjector.java:33)
+	at com.google.inject.internal.ConstructorInjector$1.call(ConstructorInjector.java:98)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:109)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:124)
+	at com.google.inject.internal.ProvisionListenerStackCallback.provision(ProvisionListenerStackCallback.java:66)
+	at com.google.inject.internal.ConstructorInjector.construct(ConstructorInjector.java:93)
+	at com.google.inject.internal.ConstructorBindingImpl$Factory.get(ConstructorBindingImpl.java:300)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1101)
+	... 53 more
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:15.603
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:15.603
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:15.603
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:15.603
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:15.614
+!MESSAGE 10:08:14.607 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:15.614
+!MESSAGE 10:08:14.726 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - Finished scanning affected files [D:\2026\backendapps\springexamples-oct26\spring-restaurantapp-streams\src\main\java\com\restaurantapp\SpringRestaurantappStreamsApplication.java]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:16.149
+!MESSAGE 10:08:16.147 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:16.149
+!MESSAGE 10:08:16.147 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:23.076
+!MESSAGE 10:08:23.075 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:23.096
+!MESSAGE 10:08:23.096 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:23.096
+!MESSAGE 10:08:23.096 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:23.404
+!MESSAGE 10:08:23.404 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 340
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:23.583
+!MESSAGE 10:08:23.583 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:24.768
+!MESSAGE 10:08:23.598 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:24.768
+!MESSAGE 10:08:23.598 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:24.768
+!MESSAGE 10:08:23.603 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:24.768
+!MESSAGE 10:08:24.768 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:24.781
+!MESSAGE 10:08:24.781 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:25.335
+!MESSAGE 10:08:24.798 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:25.836
+!MESSAGE 10:08:25.836 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:25.836
+!MESSAGE 10:08:25.836 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:26.128
+!MESSAGE 10:08:26.080 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:26.211
+!MESSAGE 10:08:26.146 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:27.922
+!MESSAGE 10:08:26.330 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:27.923
+!MESSAGE 10:08:26.677 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:27.923
+!MESSAGE 10:08:26.831 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:27.923
+!MESSAGE 10:08:27.419 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 348
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:28.015
+!MESSAGE 10:08:27.940 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:28.015
+!MESSAGE 10:08:28.014 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 349
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:28.531
+!MESSAGE 10:08:28.531 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 351
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:29.265
+!MESSAGE 10:08:28.772 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 0ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:30.372
+!MESSAGE 10:08:29.783 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:30.875
+!MESSAGE 10:08:30.806 [pool-3-thread-43] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [didSave event]: file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:31.047
+!MESSAGE Error injecting: org.apache.maven.plugins.jar.JarMojo
+!STACK 0
+com.google.inject.ProvisionException: Unable to provision, see the following errors:
+
+1) [Guice/ErrorInCustomProvider]: OutOfScopeException: Cannot access session scope outside of a scoping block
+  at SessionScopeModule.configure(SessionScopeModule.java:55)
+      \_ installed by: WireModule -> SessionScopeModule
+  at JarMojo.<init>(JarMojo.java:72)
+      \_ for 2nd parameter
+  while locating JarMojo
+
+Learn more:
+  https://github.com/google/guice/wiki/ERROR_IN_CUSTOM_PROVIDER
+
+1 error
+
+======================
+Full classname legend:
+======================
+JarMojo:             "org.apache.maven.plugins.jar.JarMojo"
+OutOfScopeException: "com.google.inject.OutOfScopeException"
+SessionScopeModule:  "org.apache.maven.session.scope.internal.SessionScopeModule"
+WireModule:          "org.eclipse.sisu.wire.WireModule"
+========================
+End of classname legend:
+========================
+
+	at com.google.inject.internal.InternalProvisionException.toProvisionException(InternalProvisionException.java:251)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1104)
+	at com.google.inject.internal.InjectorImpl.getInstance(InjectorImpl.java:1139)
+	at org.eclipse.sisu.space.AbstractDeferredClass.get(AbstractDeferredClass.java:50)
+	at com.google.inject.internal.ProviderInternalFactory.provision(ProviderInternalFactory.java:86)
+	at com.google.inject.internal.InternalFactoryToInitializableAdapter.provision(InternalFactoryToInitializableAdapter.java:57)
+	at com.google.inject.internal.ProviderInternalFactory$1.call(ProviderInternalFactory.java:67)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:109)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:124)
+	at com.google.inject.internal.ProvisionListenerStackCallback.provision(ProvisionListenerStackCallback.java:66)
+	at com.google.inject.internal.ProviderInternalFactory.circularGet(ProviderInternalFactory.java:62)
+	at com.google.inject.internal.InternalFactoryToInitializableAdapter.get(InternalFactoryToInitializableAdapter.java:47)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1101)
+	at org.eclipse.sisu.inject.Guice4$2.get(Guice4.java:235)
+	at org.eclipse.sisu.inject.LazyBeanEntry.getValue(LazyBeanEntry.java:83)
+	at org.eclipse.sisu.plexus.LazyPlexusBean.getValue(LazyPlexusBean.java:53)
+	at org.codehaus.plexus.DefaultPlexusContainer.lookup(DefaultPlexusContainer.java:267)
+	at org.codehaus.plexus.DefaultPlexusContainer.lookup(DefaultPlexusContainer.java:259)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getConfiguredMojo(DefaultMavenPluginManager.java:491)
+	at org.eclipse.m2e.core.internal.embedder.MavenImpl.getConfiguredMojo(MavenImpl.java:215)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.reflectManifestGeneration(AbstractMavenArchiverConfigurator.java:439)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.lambda$3(AbstractMavenArchiverConfigurator.java:398)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:342)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:281)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.generateManifest(AbstractMavenArchiverConfigurator.java:371)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.mavenProjectChanged(AbstractMavenArchiverConfigurator.java:228)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator$1.build(AbstractMavenArchiverConfigurator.java:178)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilderImpl.lambda$2(MavenBuilderImpl.java:159)
+	at java.base/java.util.LinkedHashMap.forEach(LinkedHashMap.java:987)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilderImpl.build(MavenBuilderImpl.java:139)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$1.method(MavenBuilder.java:164)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$1.method(MavenBuilder.java:1)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:109)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:295)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:342)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:281)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1109)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:299)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:355)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:449)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:452)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:564)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:512)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:594)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:208)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:309)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: com.google.inject.OutOfScopeException: Cannot access session scope outside of a scoping block
+	at org.apache.maven.session.scope.internal.SessionScope.getScopeState(SessionScope.java:70)
+	at org.apache.maven.session.scope.internal.SessionScope.lambda$scope$2(SessionScope.java:92)
+	at com.google.inject.internal.InternalFactoryToProviderAdapter.get(InternalFactoryToProviderAdapter.java:45)
+	at com.google.inject.internal.SingleParameterInjector.inject(SingleParameterInjector.java:40)
+	at com.google.inject.internal.SingleParameterInjector.getAll(SingleParameterInjector.java:60)
+	at com.google.inject.internal.ConstructorInjector.provision(ConstructorInjector.java:113)
+	at com.google.inject.internal.ConstructorInjector.access$000(ConstructorInjector.java:33)
+	at com.google.inject.internal.ConstructorInjector$1.call(ConstructorInjector.java:98)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:109)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:124)
+	at com.google.inject.internal.ProvisionListenerStackCallback.provision(ProvisionListenerStackCallback.java:66)
+	at com.google.inject.internal.ConstructorInjector.construct(ConstructorInjector.java:93)
+	at com.google.inject.internal.ConstructorBindingImpl$Factory.get(ConstructorBindingImpl.java:300)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1101)
+	... 53 more
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:31.049
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:31.049
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:31.049
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:31.049
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:31.059
+!MESSAGE 10:08:30.897 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:31.059
+!MESSAGE 10:08:30.923 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - Finished scanning affected files [D:\2026\backendapps\springexamples-oct26\spring-restaurantapp-streams\src\main\java\com\restaurantapp\SpringRestaurantappStreamsApplication.java]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:38.971
+!MESSAGE 10:08:31.596 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:39.599
+!MESSAGE 10:08:39.599 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 357
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:39.599
+!MESSAGE 10:08:39.599 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:39.599
+!MESSAGE 10:08:39.599 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 360
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:39.601
+!MESSAGE 10:08:39.601 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:39.601
+!MESSAGE 10:08:39.601 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 368
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:39.841
+!MESSAGE 10:08:39.839 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:47.501
+!MESSAGE 10:08:39.844 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:47.732
+!MESSAGE Error injecting: org.apache.maven.plugins.jar.JarMojo
+!STACK 0
+com.google.inject.ProvisionException: Unable to provision, see the following errors:
+
+1) [Guice/ErrorInCustomProvider]: OutOfScopeException: Cannot access session scope outside of a scoping block
+  at SessionScopeModule.configure(SessionScopeModule.java:55)
+      \_ installed by: WireModule -> SessionScopeModule
+  at JarMojo.<init>(JarMojo.java:72)
+      \_ for 2nd parameter
+  while locating JarMojo
+
+Learn more:
+  https://github.com/google/guice/wiki/ERROR_IN_CUSTOM_PROVIDER
+
+1 error
+
+======================
+Full classname legend:
+======================
+JarMojo:             "org.apache.maven.plugins.jar.JarMojo"
+OutOfScopeException: "com.google.inject.OutOfScopeException"
+SessionScopeModule:  "org.apache.maven.session.scope.internal.SessionScopeModule"
+WireModule:          "org.eclipse.sisu.wire.WireModule"
+========================
+End of classname legend:
+========================
+
+	at com.google.inject.internal.InternalProvisionException.toProvisionException(InternalProvisionException.java:251)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1104)
+	at com.google.inject.internal.InjectorImpl.getInstance(InjectorImpl.java:1139)
+	at org.eclipse.sisu.space.AbstractDeferredClass.get(AbstractDeferredClass.java:50)
+	at com.google.inject.internal.ProviderInternalFactory.provision(ProviderInternalFactory.java:86)
+	at com.google.inject.internal.InternalFactoryToInitializableAdapter.provision(InternalFactoryToInitializableAdapter.java:57)
+	at com.google.inject.internal.ProviderInternalFactory$1.call(ProviderInternalFactory.java:67)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:109)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:124)
+	at com.google.inject.internal.ProvisionListenerStackCallback.provision(ProvisionListenerStackCallback.java:66)
+	at com.google.inject.internal.ProviderInternalFactory.circularGet(ProviderInternalFactory.java:62)
+	at com.google.inject.internal.InternalFactoryToInitializableAdapter.get(InternalFactoryToInitializableAdapter.java:47)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1101)
+	at org.eclipse.sisu.inject.Guice4$2.get(Guice4.java:235)
+	at org.eclipse.sisu.inject.LazyBeanEntry.getValue(LazyBeanEntry.java:83)
+	at org.eclipse.sisu.plexus.LazyPlexusBean.getValue(LazyPlexusBean.java:53)
+	at org.codehaus.plexus.DefaultPlexusContainer.lookup(DefaultPlexusContainer.java:267)
+	at org.codehaus.plexus.DefaultPlexusContainer.lookup(DefaultPlexusContainer.java:259)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getConfiguredMojo(DefaultMavenPluginManager.java:491)
+	at org.eclipse.m2e.core.internal.embedder.MavenImpl.getConfiguredMojo(MavenImpl.java:215)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.reflectManifestGeneration(AbstractMavenArchiverConfigurator.java:439)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.lambda$3(AbstractMavenArchiverConfigurator.java:398)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:342)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:281)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.generateManifest(AbstractMavenArchiverConfigurator.java:371)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.mavenProjectChanged(AbstractMavenArchiverConfigurator.java:228)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator$1.build(AbstractMavenArchiverConfigurator.java:178)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilderImpl.lambda$2(MavenBuilderImpl.java:159)
+	at java.base/java.util.LinkedHashMap.forEach(LinkedHashMap.java:987)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilderImpl.build(MavenBuilderImpl.java:139)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$1.method(MavenBuilder.java:164)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$1.method(MavenBuilder.java:1)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:109)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:295)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:342)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:281)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1109)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:299)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:355)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:449)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:452)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:564)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:512)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:594)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:208)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:309)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: com.google.inject.OutOfScopeException: Cannot access session scope outside of a scoping block
+	at org.apache.maven.session.scope.internal.SessionScope.getScopeState(SessionScope.java:70)
+	at org.apache.maven.session.scope.internal.SessionScope.lambda$scope$2(SessionScope.java:92)
+	at com.google.inject.internal.InternalFactoryToProviderAdapter.get(InternalFactoryToProviderAdapter.java:45)
+	at com.google.inject.internal.SingleParameterInjector.inject(SingleParameterInjector.java:40)
+	at com.google.inject.internal.SingleParameterInjector.getAll(SingleParameterInjector.java:60)
+	at com.google.inject.internal.ConstructorInjector.provision(ConstructorInjector.java:113)
+	at com.google.inject.internal.ConstructorInjector.access$000(ConstructorInjector.java:33)
+	at com.google.inject.internal.ConstructorInjector$1.call(ConstructorInjector.java:98)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:109)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:124)
+	at com.google.inject.internal.ProvisionListenerStackCallback.provision(ProvisionListenerStackCallback.java:66)
+	at com.google.inject.internal.ConstructorInjector.construct(ConstructorInjector.java:93)
+	at com.google.inject.internal.ConstructorBindingImpl$Factory.get(ConstructorBindingImpl.java:300)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1101)
+	... 53 more
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:47.735
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:47.736
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:47.737
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:08:47.737
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:47.751
+!MESSAGE 10:08:47.602 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - Finished scanning affected files [D:\2026\backendapps\springexamples-oct26\spring-restaurantapp-streams\src\main\java\com\restaurantapp\SpringRestaurantappStreamsApplication.java]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:48.290
+!MESSAGE 10:08:48.287 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:54.782
+!MESSAGE 10:08:54.782 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:54.782
+!MESSAGE 10:08:54.782 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:54.782
+!MESSAGE 10:08:54.782 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:08:54.782
+!MESSAGE 10:08:54.782 [pool-3-thread-43] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - hover computation done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:04.031
+!MESSAGE 10:09:04.023 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:11.503
+!MESSAGE 10:09:11.345 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:11.504
+!MESSAGE 10:09:11.502 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:11.615
+!MESSAGE 10:09:11.615 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 331
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:12.481
+!MESSAGE 10:09:11.755 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 0ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:12.493
+!MESSAGE 10:09:12.493 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:12.493
+!MESSAGE 10:09:12.493 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:12.551
+!MESSAGE 10:09:12.549 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:12.552
+!MESSAGE 10:09:12.551 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 334
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:12.552
+!MESSAGE 10:09:12.551 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:13.004
+!MESSAGE 10:09:12.802 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 0ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:13.102
+!MESSAGE 10:09:13.101 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 336
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:13.953
+!MESSAGE 10:09:13.491 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:13.953
+!MESSAGE 10:09:13.953 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:14.601
+!MESSAGE 10:09:14.011 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:14.601
+!MESSAGE 10:09:14.289 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:15.009
+!MESSAGE 10:09:15.002 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:16.255
+!MESSAGE 10:09:15.012 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:16.255
+!MESSAGE 10:09:16.254 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:16.272
+!MESSAGE 10:09:16.263 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:16.272
+!MESSAGE 10:09:16.263 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:16.765
+!MESSAGE 10:09:16.621 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:17.121
+!MESSAGE 10:09:17.121 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 350
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:17.121
+!MESSAGE 10:09:17.121 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:17.261
+!MESSAGE 10:09:17.257 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:17.267
+!MESSAGE 10:09:17.263 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:17.513
+!MESSAGE 10:09:17.275 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:17.787
+!MESSAGE 10:09:17.785 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:17.787
+!MESSAGE 10:09:17.785 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:18.221
+!MESSAGE 10:09:17.856 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:18.289
+!MESSAGE 10:09:18.275 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:18.291
+!MESSAGE 10:09:18.289 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:18.397
+!MESSAGE 10:09:18.397 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 356
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:18.398
+!MESSAGE 10:09:18.397 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:18.617
+!MESSAGE 10:09:18.617 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:19.306
+!MESSAGE 10:09:18.787 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:19.307
+!MESSAGE 10:09:18.805 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:19.315
+!MESSAGE 10:09:19.315 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:19.318
+!MESSAGE 10:09:19.318 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:19.718
+!MESSAGE 10:09:19.335 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.035
+!MESSAGE 10:09:19.826 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.035
+!MESSAGE j.jsonrpc.services.GenericEndpoint.lambda$null$0(GenericEndpoint.java:65)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.035
+!MESSAGE 	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:152)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.035
+!MESSAGE 	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:220)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.035
+!MESSAGE 	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:187)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.035
+!MESSAGE 	at org.springframework.ide.vscode.commons.languageserver.util.ParentProcessWatcher.lambda$apply$0(ParentProcessWatcher.java:129)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.035
+!MESSAGE 	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:194)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.036
+!MESSAGE 	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:94)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.036
+!MESSAGE 	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:113)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.036
+!MESSAGE 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.036
+!MESSAGE 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.036
+!MESSAGE 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.036
+!MESSAGE 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.036
+!MESSAGE 	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.036
+!MESSAGE Caused by: java.util.concurrent.CancellationException: null
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.037
+!MESSAGE 	at java.base/java.util.concurrent.CompletableFuture.cancel(CompletableFuture.java:2552)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.037
+!MESSAGE 	... 26 common frames omitted
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.037
+!MESSAGE 10:09:19.830 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.037
+!MESSAGE 10:09:19.847 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.350
+!MESSAGE 10:09:20.331 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.351
+!MESSAGE 10:09:20.343 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.351
+!MESSAGE 10:09:20.343 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.351
+!MESSAGE 10:09:20.346 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.846
+!MESSAGE 10:09:20.507 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 0ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:20.862
+!MESSAGE 10:09:20.858 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:21.228
+!MESSAGE 10:09:21.227 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:34.916
+!MESSAGE 10:09:34.905 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:34.918
+!MESSAGE 10:09:34.918 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:34.924
+!MESSAGE 10:09:34.924 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 371
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:34.924
+!MESSAGE 10:09:34.924 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:35.441
+!MESSAGE 10:09:35.416 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:35.461
+!MESSAGE 10:09:35.454 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:35.978
+!MESSAGE 10:09:35.698 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 375
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:35.979
+!MESSAGE 10:09:35.975 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:35.986
+!MESSAGE 10:09:35.986 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 377
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:36.474
+!MESSAGE 10:09:36.460 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:36.474
+!MESSAGE 10:09:36.474 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:36.520
+!MESSAGE 10:09:36.520 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:36.807
+!MESSAGE 10:09:36.806 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 381
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:36.990
+!MESSAGE 10:09:36.976 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:36.991
+!MESSAGE 10:09:36.990 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:36.995
+!MESSAGE 10:09:36.991 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:37.481
+!MESSAGE 10:09:37.303 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:37.481
+!MESSAGE 10:09:37.479 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:37.488
+!MESSAGE 10:09:37.488 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 385
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:37.982
+!MESSAGE 10:09:37.981 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:37.991
+!MESSAGE 10:09:37.985 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:38.479
+!MESSAGE 10:09:38.081 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:53.793
+!MESSAGE 10:09:38.493 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:53.793
+!MESSAGE 10:09:38.500 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:56.404
+!MESSAGE 10:09:53.814 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:56.405
+!MESSAGE 10:09:56.404 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:56.524
+!MESSAGE 10:09:56.509 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:56.525
+!MESSAGE 10:09:56.522 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:56.525
+!MESSAGE 10:09:56.524 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:56.525
+!MESSAGE 10:09:56.524 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:56.906
+!MESSAGE 10:09:56.906 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:57.273
+!MESSAGE 10:09:56.907 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:57.273
+!MESSAGE 10:09:57.273 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:57.409
+!MESSAGE 10:09:57.409 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:09:57.410
+!MESSAGE 10:09:57.409 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:01.833
+!MESSAGE 10:10:01.793 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 0ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:01.852
+!MESSAGE 10:10:01.851 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:04.371
+!MESSAGE 10:10:04.287 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 0ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:04.392
+!MESSAGE 10:10:04.391 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:04.393
+!MESSAGE 10:10:04.391 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:04.434
+!MESSAGE 10:10:04.433 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:06.594
+!MESSAGE 10:10:04.776 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 375
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:06.594
+!MESSAGE 10:10:04.892 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:06.594
+!MESSAGE 10:10:06.593 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:11.318
+!MESSAGE 10:10:06.611 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:11.318
+!MESSAGE 10:10:06.612 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:11.318
+!MESSAGE 10:10:06.613 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:11.318
+!MESSAGE 10:10:06.977 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:11.318
+!MESSAGE 10:10:09.375 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:11.318
+!MESSAGE 10:10:11.316 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:11.852
+!MESSAGE 10:10:11.830 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:16.234
+!MESSAGE 10:10:11.863 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:16.234
+!MESSAGE 10:10:11.981 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:16.234
+!MESSAGE 10:10:11.983 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:16.235
+!MESSAGE 10:10:12.332 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:16.251
+!MESSAGE 10:10:16.250 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:21.121
+!MESSAGE 10:10:16.257 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:21.121
+!MESSAGE 10:10:21.120 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:21.318
+!MESSAGE 10:10:21.262 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:21.769
+!MESSAGE 10:10:21.463 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:21.783
+!MESSAGE 10:10:21.783 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:21.788
+!MESSAGE 10:10:21.787 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:23.385
+!MESSAGE 10:10:23.385 [pool-3-thread-43] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - completion handling - retrieve lastest snapshot for: file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:24.488
+!MESSAGE 10:10:24.488 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 383
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:24.488
+!MESSAGE 10:10:24.488 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:24.492
+!MESSAGE 10:10:24.491 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:24.547
+!MESSAGE 10:10:24.547 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:24.548
+!MESSAGE 10:10:24.547 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:24.548
+!MESSAGE 10:10:24.547 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:25.456
+!MESSAGE 10:10:25.455 [pool-3-thread-43] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - completion handling - retrieve lastest snapshot for: file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:25.473
+!MESSAGE 10:10:25.471 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:25.598
+!MESSAGE 10:10:25.597 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:25.598
+!MESSAGE 10:10:25.598 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:26.327
+!MESSAGE 10:10:25.938 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:26.327
+!MESSAGE 10:10:26.197 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:28.705
+!MESSAGE 10:10:26.338 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:28.705
+!MESSAGE 10:10:26.700 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:28.705
+!MESSAGE 10:10:27.147 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:28.705
+!MESSAGE 10:10:27.599 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:28.705
+!MESSAGE 10:10:28.704 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:28.705
+!MESSAGE 10:10:28.704 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:28.705
+!MESSAGE 10:10:28.704 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:29.024
+!MESSAGE 10:10:29.024 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:31.456
+!MESSAGE 10:10:31.455 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:34.165
+!MESSAGE 10:10:31.472 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:34.165
+!MESSAGE 10:10:31.473 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:34.292
+!MESSAGE 10:10:34.291 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:34.476
+!MESSAGE 10:10:34.305 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:34.476
+!MESSAGE 10:10:34.305 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:34.762
+!MESSAGE 10:10:34.761 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:35.263
+!MESSAGE 10:10:34.795 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:35.272
+!MESSAGE 10:10:35.263 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:35.309
+!MESSAGE 10:10:35.303 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:35.309
+!MESSAGE 10:10:35.306 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:36.319
+!MESSAGE 10:10:35.813 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:36.319
+!MESSAGE 10:10:36.319 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:36.740
+!MESSAGE 10:10:36.739 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 398
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:36.967
+!MESSAGE 10:10:36.817 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:36.968
+!MESSAGE 10:10:36.833 [pool-3-thread-46] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:37.346
+!MESSAGE 10:10:37.346 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:37.372
+!MESSAGE 10:10:37.349 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:37.801
+!MESSAGE 10:10:37.801 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:37.861
+!MESSAGE 10:10:37.857 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:38.946
+!MESSAGE 10:10:38.345 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:38.946
+!MESSAGE 10:10:38.945 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:38.946
+!MESSAGE 10:10:38.945 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:39.326
+!MESSAGE 10:10:39.326 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:40.436
+!MESSAGE 10:10:40.435 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:40.575
+!MESSAGE 10:10:40.575 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:40.937
+!MESSAGE 10:10:40.577 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:10:43.614
+!MESSAGE Error injecting: org.apache.maven.plugins.jar.JarMojo
+!STACK 0
+com.google.inject.ProvisionException: Unable to provision, see the following errors:
+
+1) [Guice/ErrorInCustomProvider]: OutOfScopeException: Cannot access session scope outside of a scoping block
+  at SessionScopeModule.configure(SessionScopeModule.java:55)
+      \_ installed by: WireModule -> SessionScopeModule
+  at JarMojo.<init>(JarMojo.java:72)
+      \_ for 2nd parameter
+  while locating JarMojo
+
+Learn more:
+  https://github.com/google/guice/wiki/ERROR_IN_CUSTOM_PROVIDER
+
+1 error
+
+======================
+Full classname legend:
+======================
+JarMojo:             "org.apache.maven.plugins.jar.JarMojo"
+OutOfScopeException: "com.google.inject.OutOfScopeException"
+SessionScopeModule:  "org.apache.maven.session.scope.internal.SessionScopeModule"
+WireModule:          "org.eclipse.sisu.wire.WireModule"
+========================
+End of classname legend:
+========================
+
+	at com.google.inject.internal.InternalProvisionException.toProvisionException(InternalProvisionException.java:251)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1104)
+	at com.google.inject.internal.InjectorImpl.getInstance(InjectorImpl.java:1139)
+	at org.eclipse.sisu.space.AbstractDeferredClass.get(AbstractDeferredClass.java:50)
+	at com.google.inject.internal.ProviderInternalFactory.provision(ProviderInternalFactory.java:86)
+	at com.google.inject.internal.InternalFactoryToInitializableAdapter.provision(InternalFactoryToInitializableAdapter.java:57)
+	at com.google.inject.internal.ProviderInternalFactory$1.call(ProviderInternalFactory.java:67)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:109)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:124)
+	at com.google.inject.internal.ProvisionListenerStackCallback.provision(ProvisionListenerStackCallback.java:66)
+	at com.google.inject.internal.ProviderInternalFactory.circularGet(ProviderInternalFactory.java:62)
+	at com.google.inject.internal.InternalFactoryToInitializableAdapter.get(InternalFactoryToInitializableAdapter.java:47)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1101)
+	at org.eclipse.sisu.inject.Guice4$2.get(Guice4.java:235)
+	at org.eclipse.sisu.inject.LazyBeanEntry.getValue(LazyBeanEntry.java:83)
+	at org.eclipse.sisu.plexus.LazyPlexusBean.getValue(LazyPlexusBean.java:53)
+	at org.codehaus.plexus.DefaultPlexusContainer.lookup(DefaultPlexusContainer.java:267)
+	at org.codehaus.plexus.DefaultPlexusContainer.lookup(DefaultPlexusContainer.java:259)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getConfiguredMojo(DefaultMavenPluginManager.java:491)
+	at org.eclipse.m2e.core.internal.embedder.MavenImpl.getConfiguredMojo(MavenImpl.java:215)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.reflectManifestGeneration(AbstractMavenArchiverConfigurator.java:439)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.lambda$3(AbstractMavenArchiverConfigurator.java:398)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:342)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:281)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.generateManifest(AbstractMavenArchiverConfigurator.java:371)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.mavenProjectChanged(AbstractMavenArchiverConfigurator.java:228)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator$1.build(AbstractMavenArchiverConfigurator.java:178)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilderImpl.lambda$2(MavenBuilderImpl.java:159)
+	at java.base/java.util.LinkedHashMap.forEach(LinkedHashMap.java:987)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilderImpl.build(MavenBuilderImpl.java:139)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$1.method(MavenBuilder.java:164)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$1.method(MavenBuilder.java:1)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:109)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:295)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:342)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:281)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1109)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:299)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:355)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:449)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:452)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:564)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:512)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:594)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:208)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:309)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: com.google.inject.OutOfScopeException: Cannot access session scope outside of a scoping block
+	at org.apache.maven.session.scope.internal.SessionScope.getScopeState(SessionScope.java:70)
+	at org.apache.maven.session.scope.internal.SessionScope.lambda$scope$2(SessionScope.java:92)
+	at com.google.inject.internal.InternalFactoryToProviderAdapter.get(InternalFactoryToProviderAdapter.java:45)
+	at com.google.inject.internal.SingleParameterInjector.inject(SingleParameterInjector.java:40)
+	at com.google.inject.internal.SingleParameterInjector.getAll(SingleParameterInjector.java:60)
+	at com.google.inject.internal.ConstructorInjector.provision(ConstructorInjector.java:113)
+	at com.google.inject.internal.ConstructorInjector.access$000(ConstructorInjector.java:33)
+	at com.google.inject.internal.ConstructorInjector$1.call(ConstructorInjector.java:98)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:109)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:124)
+	at com.google.inject.internal.ProvisionListenerStackCallback.provision(ProvisionListenerStackCallback.java:66)
+	at com.google.inject.internal.ConstructorInjector.construct(ConstructorInjector.java:93)
+	at com.google.inject.internal.ConstructorBindingImpl$Factory.get(ConstructorBindingImpl.java:300)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1101)
+	... 53 more
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:10:43.618
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:10:43.619
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:10:43.619
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:10:43.619
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:43.633
+!MESSAGE 10:10:43.505 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - Finished scanning affected files [D:\2026\backendapps\springexamples-oct26\spring-restaurantapp-streams\src\main\java\com\restaurantapp\SpringRestaurantappStreamsApplication.java]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:44.144
+!MESSAGE 10:10:44.144 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:44.175
+!MESSAGE 10:10:44.169 [pool-5-thread-21] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:44.175
+!MESSAGE 10:10:44.169 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:44.175
+!MESSAGE 10:10:44.175 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:50.989
+!MESSAGE 10:10:50.812 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:50.991
+!MESSAGE 10:10:50.989 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:50.991
+!MESSAGE 10:10:50.989 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:10:50.992
+!MESSAGE 10:10:50.992 [pool-3-thread-43] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:12:23.058
+!MESSAGE 10:12:23.058 [pool-5-thread-22] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:12:23.080
+!MESSAGE 10:12:23.080 [pool-5-thread-22] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:13:43.349
+!MESSAGE 10:12:25.287 [pool-3-thread-48] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:13:43.357
+!MESSAGE 10:13:43.356 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - doc save event: file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:13:43.696
+!MESSAGE Error injecting: org.apache.maven.plugins.jar.JarMojo
+!STACK 0
+com.google.inject.ProvisionException: Unable to provision, see the following errors:
+
+1) [Guice/ErrorInCustomProvider]: OutOfScopeException: Cannot access session scope outside of a scoping block
+  at SessionScopeModule.configure(SessionScopeModule.java:55)
+      \_ installed by: WireModule -> SessionScopeModule
+  at JarMojo.<init>(JarMojo.java:72)
+      \_ for 2nd parameter
+  while locating JarMojo
+
+Learn more:
+  https://github.com/google/guice/wiki/ERROR_IN_CUSTOM_PROVIDER
+
+1 error
+
+======================
+Full classname legend:
+======================
+JarMojo:             "org.apache.maven.plugins.jar.JarMojo"
+OutOfScopeException: "com.google.inject.OutOfScopeException"
+SessionScopeModule:  "org.apache.maven.session.scope.internal.SessionScopeModule"
+WireModule:          "org.eclipse.sisu.wire.WireModule"
+========================
+End of classname legend:
+========================
+
+	at com.google.inject.internal.InternalProvisionException.toProvisionException(InternalProvisionException.java:251)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1104)
+	at com.google.inject.internal.InjectorImpl.getInstance(InjectorImpl.java:1139)
+	at org.eclipse.sisu.space.AbstractDeferredClass.get(AbstractDeferredClass.java:50)
+	at com.google.inject.internal.ProviderInternalFactory.provision(ProviderInternalFactory.java:86)
+	at com.google.inject.internal.InternalFactoryToInitializableAdapter.provision(InternalFactoryToInitializableAdapter.java:57)
+	at com.google.inject.internal.ProviderInternalFactory$1.call(ProviderInternalFactory.java:67)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:109)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:124)
+	at com.google.inject.internal.ProvisionListenerStackCallback.provision(ProvisionListenerStackCallback.java:66)
+	at com.google.inject.internal.ProviderInternalFactory.circularGet(ProviderInternalFactory.java:62)
+	at com.google.inject.internal.InternalFactoryToInitializableAdapter.get(InternalFactoryToInitializableAdapter.java:47)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1101)
+	at org.eclipse.sisu.inject.Guice4$2.get(Guice4.java:235)
+	at org.eclipse.sisu.inject.LazyBeanEntry.getValue(LazyBeanEntry.java:83)
+	at org.eclipse.sisu.plexus.LazyPlexusBean.getValue(LazyPlexusBean.java:53)
+	at org.codehaus.plexus.DefaultPlexusContainer.lookup(DefaultPlexusContainer.java:267)
+	at org.codehaus.plexus.DefaultPlexusContainer.lookup(DefaultPlexusContainer.java:259)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getConfiguredMojo(DefaultMavenPluginManager.java:491)
+	at org.eclipse.m2e.core.internal.embedder.MavenImpl.getConfiguredMojo(MavenImpl.java:215)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.reflectManifestGeneration(AbstractMavenArchiverConfigurator.java:439)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.lambda$3(AbstractMavenArchiverConfigurator.java:398)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:342)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:281)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.generateManifest(AbstractMavenArchiverConfigurator.java:371)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator.mavenProjectChanged(AbstractMavenArchiverConfigurator.java:228)
+	at org.eclipse.m2e.mavenarchiver.internal.AbstractMavenArchiverConfigurator$1.build(AbstractMavenArchiverConfigurator.java:178)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilderImpl.lambda$2(MavenBuilderImpl.java:159)
+	at java.base/java.util.LinkedHashMap.forEach(LinkedHashMap.java:987)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilderImpl.build(MavenBuilderImpl.java:139)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$1.method(MavenBuilder.java:164)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$1.method(MavenBuilder.java:1)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:109)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:295)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:342)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:281)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1109)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:299)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:355)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:449)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:452)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:564)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:512)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:594)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:208)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:309)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: com.google.inject.OutOfScopeException: Cannot access session scope outside of a scoping block
+	at org.apache.maven.session.scope.internal.SessionScope.getScopeState(SessionScope.java:70)
+	at org.apache.maven.session.scope.internal.SessionScope.lambda$scope$2(SessionScope.java:92)
+	at com.google.inject.internal.InternalFactoryToProviderAdapter.get(InternalFactoryToProviderAdapter.java:45)
+	at com.google.inject.internal.SingleParameterInjector.inject(SingleParameterInjector.java:40)
+	at com.google.inject.internal.SingleParameterInjector.getAll(SingleParameterInjector.java:60)
+	at com.google.inject.internal.ConstructorInjector.provision(ConstructorInjector.java:113)
+	at com.google.inject.internal.ConstructorInjector.access$000(ConstructorInjector.java:33)
+	at com.google.inject.internal.ConstructorInjector$1.call(ConstructorInjector.java:98)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:109)
+	at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision(ProvisionListenerStackCallback.java:124)
+	at com.google.inject.internal.ProvisionListenerStackCallback.provision(ProvisionListenerStackCallback.java:66)
+	at com.google.inject.internal.ConstructorInjector.construct(ConstructorInjector.java:93)
+	at com.google.inject.internal.ConstructorBindingImpl$Factory.get(ConstructorBindingImpl.java:300)
+	at com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1101)
+	... 53 more
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:13:43.701
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:13:43.701
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:13:43.702
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-12 10:13:43.702
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:13:43.716
+!MESSAGE 10:13:43.363 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/service/RestaurantServiceImpl.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:13:43.717
+!MESSAGE 10:13:43.497 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - Finished scanning affected files [D:\2026\backendapps\springexamples-oct26\spring-restaurantapp-streams\src\main\java\com\restaurantapp\service\RestaurantServiceImpl.java]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:13:44.229
+!MESSAGE 10:13:44.229 [pool-3-thread-50] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:13:44.271
+!MESSAGE 10:13:44.266 [pool-5-thread-23] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:13:44.271
+!MESSAGE 10:13:44.266 [pool-3-thread-50] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:36:09.549
+!MESSAGE 10:36:09.497 [pool-5-thread-24] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:36:09.549
+!MESSAGE 10:36:09.548 [pool-3-thread-52] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:36:09.552
+!MESSAGE 10:36:09.552 [pool-3-thread-53] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/SpringRestaurantappStreamsApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:36:15.362
+!MESSAGE 10:36:15.361 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - Closed: file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/pom.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:36:15.362
+!MESSAGE 10:36:15.361 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/pom.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-12 10:36:15.554
+!MESSAGE 10:36:15.401 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2026/backendapps/springexamples-oct26/spring-restaurantapp-streams/src/main/java/com/restaurantapp/model/Restaurant.java
+
+!ENTRY org.eclipse.e4.ui.workbench 1 0 2026-12-12 10:36:17.385
+!MESSAGE ResourceCache: Workspace listener unregistered
